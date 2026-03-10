@@ -1,0 +1,17 @@
+vocabulary <http://example.com/onto-produc-cientifica/vocabulary/programa-CTI#> as programa-CTI {
+	
+	extends <http://www.w3.org/2001/XMLSchema#> as xsd
+	
+	concept programa
+	
+	scalar property id_programa_cti [
+		domain programa
+		range xsd:string
+		functional
+	]
+	scalar property nm_programa_cti [
+		domain programa
+		range xsd:string
+		functional
+	]
+}

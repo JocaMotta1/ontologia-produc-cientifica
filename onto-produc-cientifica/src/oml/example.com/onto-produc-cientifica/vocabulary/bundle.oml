@@ -1,0 +1,7 @@
+vocabulary bundle <http://example.com/onto-produc-cientifica/vocabulary/bundle#> as ^bundle {
+	
+	includes <http://example.com/onto-produc-cientifica/vocabulary/bolsista#>
+	includes <http://example.com/onto-produc-cientifica/vocabulary/projeto#>
+	includes <http://example.com/onto-produc-cientifica/vocabulary/edital#>
+	includes <http://example.com/onto-produc-cientifica/vocabulary/programa-CTI#>
+}

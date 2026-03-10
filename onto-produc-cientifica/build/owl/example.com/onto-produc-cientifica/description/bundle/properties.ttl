@@ -1,0 +1,170 @@
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/edital#id_edital>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/edital#id_edital> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_status>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_status> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/projeto#projeto>
+        rdf:type  owl:Class .
+
+<http://example.com/onto-produc-cientifica/vocabulary/bolsista#bolsista>
+        rdf:type  owl:Class .
+
+<http://example.com/onto-produc-cientifica/vocabulary/projeto#dt_inicio_projeto>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/projeto#dt_inicio_projeto> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/projeto#nm_area_conhecimento>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/projeto#nm_area_conhecimento> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/bolsista#id_semestre_bolsa_fim>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/bolsista#id_semestre_bolsa_fim> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/edital#vl_investimento>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/edital#vl_investimento> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/projeto#nm_titulo_projeto>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/projeto#nm_titulo_projeto> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/bolsista#dt_inicio_bolsa>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/bolsista#dt_inicio_bolsa> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_pessoa_bolsista>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_pessoa_bolsista> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_pais_nacionalidade_bolsista>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_pais_nacionalidade_bolsista> .
+
+owl:Nothing  rdf:type  owl:Class .
+
+<http://example.com/onto-produc-cientifica/vocabulary/projeto#dt_fim_projeto>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/projeto#dt_fim_projeto> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/projeto#submetidoA>
+        rdf:type            owl:ObjectProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/projeto#submetidoA> ;
+        owl:inverseOf       <http://example.com/onto-produc-cientifica/vocabulary/projeto#vincula> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/programa-CTI#id_programa_cti>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/programa-CTI#id_programa_cti> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_modalidade>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_modalidade> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/edital#nm_edital>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/edital#nm_edital> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/edital#vincula>
+        rdf:type            owl:ObjectProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/edital#vincula> ;
+        owl:inverseOf       <http://example.com/onto-produc-cientifica/vocabulary/edital#vinculadoA> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/bolsista#an_nascimento_bolsista>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/bolsista#an_nascimento_bolsista> .
+
+owl:Thing  rdf:type  owl:Class .
+
+<http://example.com/onto-produc-cientifica/vocabulary/edital#vinculadoA>
+        rdf:type            owl:ObjectProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/edital#vinculadoA> ;
+        owl:inverseOf       <http://example.com/onto-produc-cientifica/vocabulary/edital#vincula> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/bolsista#id_semestre_titulacao>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/bolsista#id_semestre_titulacao> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/projeto#vl_area_prioritaria>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/projeto#vl_area_prioritaria> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/projeto#id_projeto>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/projeto#id_projeto> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/bolsista#nr_cpf_bolsista>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/bolsista#nr_cpf_bolsista> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/projeto#vl_fomento>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/projeto#vl_fomento> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/programa-CTI#nm_programa_cti>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/programa-CTI#nm_programa_cti> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/edital#dt_publicacao>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/edital#dt_publicacao> .
+
+<http://example.com/onto-produc-cientifica/description/bundle/properties>
+        rdf:type         owl:Ontology ;
+        rdfs:comment     "Generated by Owl Reason 2.15.0" ;
+        owl:imports      <http://example.com/onto-produc-cientifica/description/bundle> ;
+        owl:versionInfo  "1773172992" .
+
+owl:topObjectProperty
+        rdf:type       owl:SymmetricProperty , owl:TransitiveProperty , owl:ObjectProperty ;
+        owl:inverseOf  owl:topObjectProperty .
+
+owl:topDataProperty  rdf:type  owl:DatatypeProperty .
+
+<http://example.com/onto-produc-cientifica/vocabulary/bolsista#id_semestre_defesa>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/bolsista#id_semestre_defesa> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/bolsista#desenvolve>
+        rdf:type            owl:ObjectProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/bolsista#desenvolve> ;
+        owl:inverseOf       <http://example.com/onto-produc-cientifica/vocabulary/bolsista#desenvolvidoPor> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/bolsista#vl_recebido>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/bolsista#vl_recebido> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/projeto#vincula>
+        rdf:type            owl:ObjectProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/projeto#vincula> ;
+        owl:inverseOf       <http://example.com/onto-produc-cientifica/vocabulary/projeto#submetidoA> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_cidade_endereco_bolsista>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_cidade_endereco_bolsista> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/projeto#nm_rde>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/projeto#nm_rde> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/bolsista#id_bolsa>
+        rdf:type            owl:FunctionalProperty , owl:DatatypeProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/bolsista#id_bolsa> .
+
+<http://example.com/onto-produc-cientifica/vocabulary/programa-CTI#programa>
+        rdf:type  owl:Class .
+
+<http://example.com/onto-produc-cientifica/vocabulary/edital#edital>
+        rdf:type  owl:Class .
+
+<http://example.com/onto-produc-cientifica/vocabulary/bolsista#desenvolvidoPor>
+        rdf:type            owl:ObjectProperty ;
+        rdfs:subPropertyOf  <http://example.com/onto-produc-cientifica/vocabulary/bolsista#desenvolvidoPor> ;
+        owl:inverseOf       <http://example.com/onto-produc-cientifica/vocabulary/bolsista#desenvolve> .

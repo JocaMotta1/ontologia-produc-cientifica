@@ -1,0 +1,159 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://example.com/onto-produc-cientifica/vocabulary/edital#"
+     xml:base="http://example.com/onto-produc-cientifica/vocabulary/edital"
+     xmlns:oml="http://opencaesar.io/oml#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:edital="http://example.com/onto-produc-cientifica/vocabulary/edital#">
+    <owl:Ontology rdf:about="http://example.com/onto-produc-cientifica/vocabulary/edital">
+        <owl:imports rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/programa-CTI"/>
+        <oml:namespace rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/edital#"/>
+        <oml:prefix>edital</oml:prefix>
+        <oml:type rdf:resource="http://opencaesar.io/oml#Vocabulary"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://opencaesar.io/oml#relationBase -->
+
+
+    <owl:AnnotationProperty rdf:about="http://opencaesar.io/oml#relationBase"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/edital#vincula -->
+
+
+    <owl:ObjectProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/edital#vincula">
+        <owl:inverseOf rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/edital#vinculadoA"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/programa-CTI#programa"/>
+        <rdfs:range rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/edital#edital"/>
+        <oml:relationBase rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/edital#vinculadoA"/>
+        <oml:type rdf:resource="http://opencaesar.io/oml#ReverseRelation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/edital#vinculadoA -->
+
+
+    <owl:ObjectProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/edital#vinculadoA">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/edital#edital"/>
+        <rdfs:range rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/programa-CTI#programa"/>
+        <oml:type rdf:resource="http://opencaesar.io/oml#UnreifiedRelation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/edital#dt_publicacao -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/edital#dt_publicacao">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/edital#edital"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/edital#id_edital -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/edital#id_edital">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/edital#edital"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/edital#nm_edital -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/edital#nm_edital">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/edital#edital"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/edital#vl_investimento -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/edital#vl_investimento">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/edital#edital"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/edital#edital -->
+
+
+    <owl:Class rdf:about="http://example.com/onto-produc-cientifica/vocabulary/edital#edital">
+        <oml:type rdf:resource="http://opencaesar.io/oml#Concept"/>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 5.5.0.2023-01-14T12:41:38Z) https://github.com/owlcs/owlapi/ -->
+
+

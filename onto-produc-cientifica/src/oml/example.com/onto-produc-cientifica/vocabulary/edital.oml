@@ -1,0 +1,36 @@
+vocabulary <http://example.com/onto-produc-cientifica/vocabulary/edital#> as edital {
+	
+	extends <http://example.com/onto-produc-cientifica/vocabulary/programa-CTI#> as programa-CTI
+	extends <http://www.w3.org/2001/XMLSchema#> as xsd
+	
+	concept edital
+	
+	scalar property id_edital [
+		domain edital
+		range xsd:string
+		functional
+	]
+	scalar property nm_edital [
+		domain edital
+		range xsd:string
+		functional
+	]
+	scalar property dt_publicacao [
+		domain edital
+		range xsd:string
+		functional
+	]
+	scalar property vl_investimento [
+		domain edital
+		range xsd:double
+		functional
+	]
+	
+	relation vinculadoA [
+		from edital
+		to programa-CTI:programa
+		reverse vincula
+		asymmetric
+		irreflexive
+	]
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuites name="http://example.com/onto-produc-cientifica/description/bundle">
+  <testsuite name="Consistency">
+    <testcase name="http://example.com/onto-produc-cientifica/description/bundle"/>
+  </testsuite>
+  <testsuite name="Satisfiability">
+    <testcase name="http://www.w3.org/2002/07/owl#Thing"/>
+    <testcase name="http://example.com/onto-produc-cientifica/vocabulary/bolsista#bolsista"/>
+    <testcase name="http://example.com/onto-produc-cientifica/vocabulary/edital#edital"/>
+    <testcase name="http://example.com/onto-produc-cientifica/vocabulary/projeto#projeto"/>
+    <testcase name="http://example.com/onto-produc-cientifica/vocabulary/programa-CTI#programa"/>
+  </testsuite>
+</testsuites>

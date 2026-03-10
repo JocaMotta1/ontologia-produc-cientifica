@@ -1,0 +1,5 @@
+description bundle <http://example.com/onto-produc-cientifica/description/bundle#> as ^bundle {
+	
+	includes <http://example.com/onto-produc-cientifica/description/instancias#>
+	uses <http://example.com/onto-produc-cientifica/vocabulary/bundle#>
+}

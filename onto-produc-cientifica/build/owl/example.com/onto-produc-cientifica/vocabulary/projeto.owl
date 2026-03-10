@@ -1,0 +1,277 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://example.com/onto-produc-cientifica/vocabulary/projeto#"
+     xml:base="http://example.com/onto-produc-cientifica/vocabulary/projeto"
+     xmlns:oml="http://opencaesar.io/oml#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:projeto="http://example.com/onto-produc-cientifica/vocabulary/projeto#">
+    <owl:Ontology rdf:about="http://example.com/onto-produc-cientifica/vocabulary/projeto">
+        <owl:imports rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/edital"/>
+        <oml:namespace rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/projeto#"/>
+        <oml:prefix>projeto</oml:prefix>
+        <oml:type rdf:resource="http://opencaesar.io/oml#Vocabulary"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/projeto#area-conhecimento -->
+
+
+    <rdfs:Datatype rdf:about="http://example.com/onto-produc-cientifica/vocabulary/projeto#area-conhecimento">
+        <owl:equivalentClass>
+            <rdfs:Datatype>
+                <owl:oneOf>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                        <rdf:first>EXATAS</rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first>HUMANAS</rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                        <rdf:first>SAÚDE</rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </owl:oneOf>
+            </rdfs:Datatype>
+        </owl:equivalentClass>
+    </rdfs:Datatype>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/projeto#area-prioritaria -->
+
+
+    <rdfs:Datatype rdf:about="http://example.com/onto-produc-cientifica/vocabulary/projeto#area-prioritaria">
+        <owl:equivalentClass>
+            <rdfs:Datatype>
+                <owl:oneOf>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                        <rdf:first>NÃO</rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first>SIM</rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </owl:oneOf>
+            </rdfs:Datatype>
+        </owl:equivalentClass>
+    </rdfs:Datatype>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/projeto#rde -->
+
+
+    <rdfs:Datatype rdf:about="http://example.com/onto-produc-cientifica/vocabulary/projeto#rde">
+        <owl:equivalentClass>
+            <rdfs:Datatype>
+                <owl:oneOf>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                        <rdf:first>FORA RMR</rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first>RMR</rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </owl:oneOf>
+            </rdfs:Datatype>
+        </owl:equivalentClass>
+    </rdfs:Datatype>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/projeto#submetidoA -->
+
+
+    <owl:ObjectProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/projeto#submetidoA">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/projeto#projeto"/>
+        <rdfs:range rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/edital#edital"/>
+        <oml:type rdf:resource="http://opencaesar.io/oml#UnreifiedRelation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/projeto#vincula -->
+
+
+    <owl:ObjectProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/projeto#vincula">
+        <owl:inverseOf rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/projeto#submetidoA"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/edital#edital"/>
+        <rdfs:range rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/projeto#projeto"/>
+        <oml:relationBase rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/projeto#submetidoA"/>
+        <oml:type rdf:resource="http://opencaesar.io/oml#ReverseRelation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/projeto#dt_fim_projeto -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/projeto#dt_fim_projeto">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/projeto#projeto"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/projeto#dt_inicio_projeto -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/projeto#dt_inicio_projeto">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/projeto#projeto"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/projeto#id_projeto -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/projeto#id_projeto">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/projeto#projeto"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/projeto#nm_area_conhecimento -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/projeto#nm_area_conhecimento">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/projeto#projeto"/>
+        <rdfs:range rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/projeto#area-conhecimento"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/projeto#nm_rde -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/projeto#nm_rde">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/projeto#projeto"/>
+        <rdfs:range rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/projeto#rde"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/projeto#nm_titulo_projeto -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/projeto#nm_titulo_projeto">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/projeto#projeto"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/projeto#vl_area_prioritaria -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/projeto#vl_area_prioritaria">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/projeto#projeto"/>
+        <rdfs:range rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/projeto#area-prioritaria"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/projeto#vl_fomento -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/projeto#vl_fomento">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/projeto#projeto"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/projeto#projeto -->
+
+
+    <owl:Class rdf:about="http://example.com/onto-produc-cientifica/vocabulary/projeto#projeto">
+        <oml:type rdf:resource="http://opencaesar.io/oml#Concept"/>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 5.5.0.2023-01-14T12:41:38Z) https://github.com/owlcs/owlapi/ -->
+
+

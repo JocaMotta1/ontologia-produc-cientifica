@@ -1,0 +1,301 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://example.com/onto-produc-cientifica/vocabulary/bolsista#"
+     xml:base="http://example.com/onto-produc-cientifica/vocabulary/bolsista"
+     xmlns:oml="http://opencaesar.io/oml#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:bolsista="http://example.com/onto-produc-cientifica/vocabulary/bolsista#">
+    <owl:Ontology rdf:about="http://example.com/onto-produc-cientifica/vocabulary/bolsista">
+        <owl:imports rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/projeto"/>
+        <oml:namespace rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#"/>
+        <oml:prefix>bolsista</oml:prefix>
+        <oml:type rdf:resource="http://opencaesar.io/oml#Vocabulary"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/bolsista#modalidade -->
+
+
+    <rdfs:Datatype rdf:about="http://example.com/onto-produc-cientifica/vocabulary/bolsista#modalidade">
+        <owl:equivalentClass>
+            <rdfs:Datatype>
+                <owl:oneOf>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                        <rdf:first>DOUTORADO</rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first>MESTRADO</rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </owl:oneOf>
+            </rdfs:Datatype>
+        </owl:equivalentClass>
+    </rdfs:Datatype>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/bolsista#status -->
+
+
+    <rdfs:Datatype rdf:about="http://example.com/onto-produc-cientifica/vocabulary/bolsista#status">
+        <owl:equivalentClass>
+            <rdfs:Datatype>
+                <owl:oneOf>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                        <rdf:first>ADIMPLENTE</rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#List"/>
+                                <rdf:first>INADIMPLENTE</rdf:first>
+                                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </owl:oneOf>
+            </rdfs:Datatype>
+        </owl:equivalentClass>
+    </rdfs:Datatype>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/bolsista#desenvolve -->
+
+
+    <owl:ObjectProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/bolsista#desenvolve">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#bolsista"/>
+        <rdfs:range rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/projeto#projeto"/>
+        <oml:type rdf:resource="http://opencaesar.io/oml#UnreifiedRelation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/bolsista#desenvolvidoPor -->
+
+
+    <owl:ObjectProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/bolsista#desenvolvidoPor">
+        <owl:inverseOf rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#desenvolve"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/projeto#projeto"/>
+        <rdfs:range rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#bolsista"/>
+        <oml:relationBase rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#desenvolve"/>
+        <oml:type rdf:resource="http://opencaesar.io/oml#ReverseRelation"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/bolsista#an_nascimento_bolsista -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/bolsista#an_nascimento_bolsista">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#bolsista"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/bolsista#dt_inicio_bolsa -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/bolsista#dt_inicio_bolsa">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#bolsista"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/bolsista#id_bolsa -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/bolsista#id_bolsa">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#bolsista"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/bolsista#id_semestre_bolsa_fim -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/bolsista#id_semestre_bolsa_fim">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#bolsista"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/bolsista#id_semestre_defesa -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/bolsista#id_semestre_defesa">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#bolsista"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/bolsista#id_semestre_titulacao -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/bolsista#id_semestre_titulacao">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#bolsista"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_cidade_endereco_bolsista -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_cidade_endereco_bolsista">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#bolsista"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_modalidade -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_modalidade">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#bolsista"/>
+        <rdfs:range rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#modalidade"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_pais_nacionalidade_bolsista -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_pais_nacionalidade_bolsista">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#bolsista"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_pessoa_bolsista -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_pessoa_bolsista">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#bolsista"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_status -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/bolsista#nm_status">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#bolsista"/>
+        <rdfs:range rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#status"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/bolsista#nr_cpf_bolsista -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/bolsista#nr_cpf_bolsista">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#bolsista"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/bolsista#vl_recebido -->
+
+
+    <owl:DatatypeProperty rdf:about="http://example.com/onto-produc-cientifica/vocabulary/bolsista#vl_recebido">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://example.com/onto-produc-cientifica/vocabulary/bolsista#bolsista"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+
+    
+
+
+    <!-- http://example.com/onto-produc-cientifica/vocabulary/bolsista#bolsista -->
+
+
+    <owl:Class rdf:about="http://example.com/onto-produc-cientifica/vocabulary/bolsista#bolsista">
+        <oml:type rdf:resource="http://opencaesar.io/oml#Concept"/>
+    </owl:Class>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 5.5.0.2023-01-14T12:41:38Z) https://github.com/owlcs/owlapi/ -->
+
+
